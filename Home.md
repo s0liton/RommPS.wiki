@@ -1,18 +1,79 @@
-# Introduction
-Welcome to the RommPS wiki! Both it and RommDeck have grown immensely since releasing a few months ago, with enough functionality to require a dedicated user manual. I never thought that this whole thing which started as a way to want to unify all my systems with Romm, would end up helping so many others take full advantage of the super capable PS5. Thanks for trying out my apps, and I hope they continue serving you well.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/s0liton/RommPS/images/banner-dark.svg">
+  <img alt="RommPS and RommDeck, the user manual" src="https://raw.githubusercontent.com/wiki/s0liton/RommPS/images/banner-light.svg">
+</picture>
 
-# What is RommPS and what does it do?
-RommPS is a client for jailbroken PS5s which allows you to interact with a RomM server enabling you to download games, sync saves and states, and download BIOS/firmware files, and more. While this app began as a PS5 and PS4 application, it has now expanded to the Steam Deck and other ARM based linux devices. 
+Welcome to the RommPS wiki! Both RommPS and RommDeck have grown a lot since they first released a few months ago, enough that they need a proper manual. This whole thing started because I wanted all my systems unified under RomM, and I never expected it to end up helping so many others get the most out of the very capable PS5. Thanks for trying out my apps, and I hope they keep serving you well.
 
-## Some of its features include:
+## What is RommPS?
 
-- Download games files across all your platforms.
-- Direct PKG, ExFAT, and folder support for PS4 and PS5 games.
-- PS4 and PS5 save backups (encrypted).
-- Bidirectional sync of saves, memory cards, and save states.
-- Firmware/BIOS/platform file downloading.
-- Supports all known emulators, automatically configuring syncing for you.
-- View your games through collections, filters, and favorites.
-- Supports multiple user accounts and maps to multi-user console emulators.
-- A beautiful, modern UI on the console along with a versatile web ui for off console control.
-- (Early Access) Launch games directly to RetroArch, with plans to launch to any and all emulators.
+RommPS is a [RomM](https://romm.app) client for jailbroken PS5 and PS4 consoles. It connects to your RomM server so you can download games, sync saves and save states, grab BIOS and firmware files, and a lot more. **RommDeck** is the same app and sync engine rebuilt for the Steam Deck, and it also runs on other Linux machines, ARM handhelds included.
+
+![RommPS library on the PS5](https://raw.githubusercontent.com/wiki/s0liton/RommPS/images/library.png)
+
+### What it does
+
+- Downloads games for all your platforms into the folders your emulators actually read.
+- Installs PS4 and PS5 games from PKG files, exFAT images and game folders.
+- Syncs saves, memory cards and save states both ways, in the background, while you play.
+- Backs up PS4 and PS5 game saves (encrypted, the way the console keeps them).
+- Pulls down the BIOS, firmware and system files your emulators need.
+- Ships profiles for pretty much every known emulator and sets up syncing for you.
+- Browses your library by platform, collection and favorites.
+- Handles multiple console accounts, each linked to its own RomM user, including emulators that have users of their own.
+- Has a nice native UI on the console and a web UI for when you're on your phone or computer.
+- Launches games straight from the app. Every emulator on the Steam Deck, RetroArch on the PS5 (early access).
+
+## Where to start
+
+| I want to... | Go to |
+| --- | --- |
+| Check if my setup is supported | [Requirements](Requirements) |
+| Install on a PS5 | [Installing on PS5](Installing-on-PS5) |
+| Install on a PS4 | [Installing on PS4](Installing-on-PS4) |
+| Install on a Steam Deck or Linux handheld | [Installing on Steam Deck](Installing-on-Steam-Deck) |
+| Connect to my RomM server | [Setup Wizard](Setup-Wizard) |
+| Understand how my saves are handled | [Save Sync](Save-Sync) |
+| See if my emulator is supported | [PS5](PS5-Emulators) · [PS4](PS4-Emulators) · [Steam Deck](Steam-Deck-Emulators) |
+| Fix something that's broken | [Troubleshooting](Troubleshooting) |
+| Build it or hack on it | [Development](Architecture) |
+
+## Contents
+
+**Getting started**
+[Requirements](Requirements) ·
+[Installing on PS5](Installing-on-PS5) ·
+[Installing on PS4](Installing-on-PS4) ·
+[Installing on Steam Deck](Installing-on-Steam-Deck) ·
+[Setup Wizard](Setup-Wizard)
+
+**Using the app**
+[Getting Around](Getting-Around) ·
+[Library and Downloads](Library-and-Downloads) ·
+[PS4 and PS5 Games](PS4-and-PS5-Games) ·
+[Save Sync](Save-Sync) ·
+[Memory Cards and Save States](Memory-Cards-and-Save-States) ·
+[BIOS and Firmware](BIOS-and-Firmware) ·
+[Playing Games](Playing-Games) ·
+[Multiple Users](Multiple-Users) ·
+[Web UI](Web-UI) ·
+[Settings](Settings) ·
+[Updates](Updates)
+
+**Emulators**
+[PS5 Emulators](PS5-Emulators) ·
+[PS4 Emulators](PS4-Emulators) ·
+[Steam Deck Emulators](Steam-Deck-Emulators) ·
+[Custom Emulator Profiles](Custom-Emulator-Profiles)
+
+**Help**
+[Troubleshooting](Troubleshooting) ·
+[FAQ](FAQ) ·
+[Reporting a Bug](Reporting-a-Bug)
+
+**Development**
+[Architecture](Architecture) ·
+[Files and Config](Files-and-Config) ·
+[Profile Reference](Profile-Reference) ·
+[Building from Source](Building-from-Source) ·
+[Contributing](Contributing)

@@ -1,0 +1,1 @@
+<sub>Found something wrong or out of date? [Open an issue](https://github.com/s0liton/RommPS/issues) · [Releases](https://github.com/s0liton/RommPS/releases) · [Watch it get built on YouTube](https://www.youtube.com/@soliton_radar) · <a href="https://ko-fi.com/M7G128GENT">Buy me a coffee</a></sub>

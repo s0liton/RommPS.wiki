@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#15121c"/>
+      <stop offset="1" stop-color="#231a30"/>
+    </linearGradient>
+    <linearGradient id="ps" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#7cc8fb"/>
+      <stop offset="1" stop-color="#b65bd8"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="260" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="260" rx="18" fill="url(#grid)"/>
+  <circle cx="1080" cy="40" r="160" fill="url(#ps)" opacity="0.18"/>
+  <circle cx="980" cy="250" r="110" fill="url(#ps)" opacity="0.10"/>
+  <g font-family="Montserrat, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="64" y="138" font-size="92" font-weight="500" fill="#f4f1f8" letter-spacing="-1">Romm<tspan fill="url(#ps)">PS</tspan></text>
+    <text x="70" y="190" font-size="26" fill="#a79fb5">and <tspan fill="#f4f1f8" font-weight="600">RommDeck</tspan>  ·  the user manual</text>
+  </g>
+  <rect x="70" y="212" width="120" height="5" rx="2.5" fill="url(#ps)"/>
+</svg>
