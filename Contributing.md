@@ -27,6 +27,17 @@ See [Reporting a Bug](Reporting-a-Bug). A diagnostic bundle makes a huge differe
 
 See [Architecture](Architecture) and [Building from Source](Building-from-Source) to get going.
 
+## AI assistance and code
+
+It is my opinion that AI should augment but not replace your human abilities when building your applications. AI is remarkable stuff that can truly help development move along or take care of tedious tasks for you, but it must be used methodically and carefully to not introduce vulnerabilities or bugs. With that said, I generally tend NOT to accept PRs containing AI generated code if I do not have the time to vet it out line by line. If you wish to contribute and use AI to generate more than 25% of your code, ensure you stick to the following guidelines:
+
+- No AI attribution, credit, or claims are ever allowed in the codebase or comments due to legal and ethical concerns.
+- All features, bug fixes, or changes produced must be HUMAN tested, that means good ol' QA, put your hands on the controller and try everything testing.
+- Have your agents work on one feature, bug fix, or unit of work at a time.
+- Have your agents keep security and vulnerability prevention as a priority while they work.
+- Have your agents build appropriate automated end to end testing like what exists in the repo today.
+- Take time to familiarize yourself with the codebase, even if you ask an agent to ELI5 for you. I want you to understand how what you're working on actually works.
+
 ## Support the project
 
 If RommPS saves your saves, you can [buy me a coffee](https://ko-fi.com/M7G128GENT). I also stream development on [YouTube](https://www.youtube.com/@soliton_radar) sometimes.

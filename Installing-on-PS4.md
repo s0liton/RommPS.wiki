@@ -1,5 +1,5 @@
 > [!WARNING]
-> PS4 support is **experimental**. It works, people use it, but it gets less testing than the PS5 and the Deck.
+> PS4 support is **experimental**. It works and people use it, but it gets less testing than the PS5 and the Deck.
 
 On the PS4 there is no native app UI. The home screen app installs the background service and then shows you the [Web UI](Web-UI). The service is what syncs, and it keeps running whether the app is open or not.
 

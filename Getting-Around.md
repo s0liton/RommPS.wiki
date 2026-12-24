@@ -1,5 +1,8 @@
 RommPS and RommDeck share the same native UI. The only real differences are the button names (Cross/Circle on PlayStation, A/B on the Deck) and a couple of Deck-only extras.
 
+> [!NOTE]
+> The screenshots in this manual come from RommDeck, because it's a lot easier to grab them there. The PS5 app looks the same, just with Cross/Circle on the button hints and the console's name where the Deck's is.
+
 ## Tabs
 
 Switch tabs with **L1/R1**, or tap them on the Deck.
@@ -15,6 +18,8 @@ Switch tabs with **L1/R1**, or tap them on the Deck.
 The top bar shows who you're signed in as and on which server, with a lock when the connection is HTTPS. A coloured dot shows up when something's wrong: no network, RomM not answering, or RomM signed you out.
 
 ## Home
+
+<img src="https://raw.githubusercontent.com/wiki/s0liton/RommPS/images/deck-home.png" width="720" alt="The Home tab">
 
 The headline tells you where things stand: *Your saves are synced*, *N saves need you*, *The last sync failed*, or *Syncing*. Under it:
 
@@ -50,7 +55,7 @@ The headline tells you where things stand: *Your saves are synced*, *N saves nee
 
 The Deck's buttons map by position: **A** is Cross, **B** is Circle, **X** is Square, **Y** is Triangle, **Menu** is Options.
 
-It also does touch and mouse. Tap tabs, rows and the button hints at the bottom of the screen. Drag or fling to scroll, slide along the A-Z bar to jump letters, and tap outside a pop-up to close it.
+It also does touch and mouse, so you can tap tabs, rows and the button hints at the bottom of the screen. Drag or fling to scroll, slide along the A-Z bar to jump letters, and tap outside a pop-up to close it.
 
 In Desktop Mode, the keyboard works too:
 

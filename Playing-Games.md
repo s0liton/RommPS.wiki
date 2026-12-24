@@ -1,6 +1,8 @@
-You can start games straight from RommPS and RommDeck. The latest save comes down first, the game starts, and when you quit you're back in the app.
+You can now start games straight from RommPS and RommDeck. This is a nice and clean experience eliminating the need for another frontend like ES-DE.
 
 ## Steam Deck
+
+<img src="https://raw.githubusercontent.com/wiki/s0liton/RommPS/images/deck-game-details.png" width="720" alt="A game's details, with Play at the top">
 
 Every emulator RommDeck knows about can be launched.
 
@@ -40,4 +42,4 @@ You can always change it with left/right before you press Play.
 
 ## From the web UI
 
-The [Web UI](Web-UI) also has a **Play** button on each game, which starts it on the device. Good for when you're lazy and the controller is across the room.
+The [Web UI](Web-UI) also has a **Play** button on each game, which starts it on the device. It's good for when you're lazy and the controller is across the room.

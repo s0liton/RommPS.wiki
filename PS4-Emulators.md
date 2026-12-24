@@ -1,4 +1,4 @@
-The PS4 has its own set of profiles. Same idea as the [PS5](PS5-Emulators): turn on what you have, and RommPS knows where everything goes.
+The PS4 has its own set of profiles. It works the same way as on the [PS5](PS5-Emulators), so turn on what you have and RommPS knows where everything goes.
 
 | Emulator | Systems | Saves | States | Notes |
 | --- | --- | :---: | :---: | --- |

@@ -13,19 +13,19 @@ RommPS can't reach the server at all.
 - Check the address in **Settings > Server connection**, including `http` vs `https` and the port.
 - If RomM moved to a new address or port, just change it there. Pairing is kept.
 
-RommPS waits and tries again on its own once the server is back. It doesn't hammer it.
+RommPS keeps retrying on its own (at a polite pace) and picks back up once the server is back.
 </details>
 
 <details>
 <summary><b>"X answers, but not as RomM"</b></summary>
 
-Something is at that address, just not RomM. Usually it's the wrong port, or a reverse proxy sending the request somewhere else (a login page, a different app). Use the address you'd type in a browser to get to RomM's own page.
+There's something at that address, but it isn't RomM. Usually it's the wrong port, or a reverse proxy sending the request somewhere else (a login page, a different app). Use the address you'd type in a browser to get to RomM's own page.
 </details>
 
 <details>
 <summary><b>"This console isn't connected to a network"</b></summary>
 
-Exactly what it says. Check the console's network settings.
+Check the console's network settings.
 </details>
 
 <details>
@@ -48,13 +48,13 @@ The device clock is before 2020, which breaks HTTPS and save timestamps. Set the
 <details>
 <summary><b>"RomM signed this console out"</b></summary>
 
-The token was revoked or expired on the RomM side. Go to **Settings > Server connection > Pair again**. Nothing on the device is lost.
+The token was revoked or expired on the RomM side. Go to **Settings > Server connection > Pair again**. You won't lose anything on the device.
 </details>
 
 <details>
 <summary><b>Favorites or collections are missing</b></summary>
 
-If you paired before 1.4.0 (collections) or 1.5.0 (favorites), RomM didn't give RommPS permission for them. **Settings > Server connection > Pair again**, once.
+If you paired before 1.4.0 (collections) or 1.5.0 (favorites), RomM didn't give RommPS permission for them. Running **Settings > Server connection > Pair again** once fixes that.
 </details>
 
 <details>
@@ -197,11 +197,11 @@ On the PS5, Play only works with RetroArch for now. See [Playing Games](Playing-
 <details>
 <summary><b>PS5: RetroArch is "too old to be handed a game"</b></summary>
 
-Update RetroArch. You need mihawk-99's 4.7.0 beta 4 or newer.
+Update RetroArch to mihawk-99's 4.7.0 beta 4 or newer.
 </details>
 
 <details>
 <summary><b>PS5: "nobody is signed in on the console"</b></summary>
 
-Sign in to a console account first. RetroArch has to run as someone.
+Sign in to a console account first, since RetroArch has to run as someone.
 </details>

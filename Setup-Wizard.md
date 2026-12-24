@@ -7,6 +7,8 @@ The setup wizard runs the first time you open RommPS (or RommDeck, or the web UI
 
 ## 1. Connect to your RomM server
 
+<img src="https://raw.githubusercontent.com/wiki/s0liton/RommPS/images/deck-setup-1-server.png" width="720" alt="Step 1, connecting to the RomM server">
+
 Enter your server's address, including the port if it has one:
 
 ```
@@ -21,6 +23,8 @@ Press **R2** (on the Deck, the button shown on screen) to connect.
 
 ## 2. Approve the device in RomM
 
+<img src="https://raw.githubusercontent.com/wiki/s0liton/RommPS/images/deck-setup-2-approve.png" width="720" alt="Step 2, approving the device in RomM">
+
 RommPS uses RomM's device pairing, so you never type your RomM password into the console. The screen shows a web address, a QR code and a short code.
 
 1. On your phone or computer, scan the QR code or open the address.
@@ -29,11 +33,13 @@ RommPS uses RomM's device pairing, so you never type your RomM password into the
 
 The wizard moves on by itself once RomM approves it.
 
-**Pairing code instead:** the web UI also offers *Use a pairing code instead*. Create one in RomM under **Profile > Client API Tokens** and paste it in.
+If you'd rather use a pairing code, the web UI also offers *Use a pairing code instead*. Create one in RomM under **Profile > Client API Tokens** and paste it in.
 
 If more than one person uses the console, the wizard first asks *whose* saves are on it, and then asks each person to sign in to RomM as themselves. See [Multiple Users](Multiple-Users).
 
 ## 3. Your emulators
+
+<img src="https://raw.githubusercontent.com/wiki/s0liton/RommPS/images/deck-setup-3-emulators.png" width="720" alt="Step 3, the emulators found on the device">
 
 RommPS looks for every emulator it knows and lists them by system. For each system you can set:
 
@@ -52,7 +58,9 @@ Systems with no built-in profile get a **Set up manually** option, where you pic
 
 ## 4. Before the first sync
 
-This step shows what the first sync is going to do, before it does it:
+<img src="https://raw.githubusercontent.com/wiki/s0liton/RommPS/images/deck-setup-4-preview.png" width="720" alt="Step 4, the preview of the first sync">
+
+This step shows you what the first sync is going to do before it actually does it:
 
 | Tile | Meaning |
 | --- | --- |
@@ -69,6 +77,8 @@ Two toggles here:
 - **My saves are backed up.** You have to switch this on to continue. Yes, I'm making you promise.
 
 ## 5. When to sync
+
+<img src="https://raw.githubusercontent.com/wiki/s0liton/RommPS/images/deck-setup-5-when.png" width="720" alt="Step 5, conflict and sync options">
 
 Pick how conflicts get resolved and when syncing happens. The defaults (*Ask me* and *Automatically*) are what most people want. Every option is explained in [Save Sync](Save-Sync#when-it-syncs).
 

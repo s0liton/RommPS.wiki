@@ -8,7 +8,7 @@ If you can, reproduce the problem right before grabbing logs. Logs rotate, and t
 
 **Settings > Diagnostic bundle** in the app, or the **Diagnostic bundle** button on the web UI's **Log** page.
 
-It saves a zip to the data folder (and to a USB drive if one's plugged in), and tells you where. The newest 3 bundles are kept.
+It saves a zip to the data folder (and to a USB drive if one's plugged in) and tells you where it went. The newest 3 bundles are kept.
 
 What's inside:
 

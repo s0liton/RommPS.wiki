@@ -1,6 +1,8 @@
-Every setting, where it lives, and what it does. Settings marked **Web** only exist in the [Web UI](Web-UI). The `config.json` key is there for people who like editing files, see [Files and Config](Files-and-Config).
+Here's every setting, where it lives and what it does. Settings marked **Web** only exist in the [Web UI](Web-UI). The `config.json` key is there for people who like editing files (see [Files and Config](Files-and-Config)).
 
 ## RomM
+
+<img src="https://raw.githubusercontent.com/wiki/s0liton/RommPS/images/deck-settings.png" width="720" alt="The Settings tab">
 
 | Setting | Options | What it does | Key |
 | --- | --- | --- | --- |

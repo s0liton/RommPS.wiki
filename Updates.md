@@ -18,7 +18,7 @@ After an update, **What's new** pops up once. You can read it again any time in 
 | PS4 | The payload in `/data/payloads/` | With the next jailbreak |
 | Steam Deck / Linux | The AppImage, wherever you keep it | Next time you open RommDeck |
 
-On the Deck you can also update by hand, see [Installing on Steam Deck](Installing-on-Steam-Deck#updating).
+On the Deck you can also update by hand. See [Installing on Steam Deck](Installing-on-Steam-Deck#updating).
 
 ## Are updates safe?
 
@@ -30,4 +30,4 @@ Emulator profiles (presets) update straight from GitHub, without a new app versi
 
 ## Dev builds
 
-There's usually a development pre-release on the [releases page](https://github.com/s0liton/RommPS/releases) with the upcoming version's features. It's the bleeding edge: it compiles and it passed the tests, and that's about all I'll promise. Pre-releases are never installed automatically, you have to grab them yourself.
+There's usually a development pre-release on the [releases page](https://github.com/s0liton/RommPS/releases) with the upcoming version's features. It's the bleeding edge. It compiles and it passed the tests, and that's about all I'll promise. Pre-releases are never installed automatically, so you have to grab them yourself.

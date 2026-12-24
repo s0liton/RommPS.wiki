@@ -7,7 +7,7 @@
 | Device | App | Status | Notes |
 | --- | --- | --- | --- |
 | PS5 | RommPS | Stable | Any jailbroken firmware with a working HEN. etaHEN or onionHEN is recommended so the service starts on its own. |
-| PS4 | RommPS | Experimental | GoldHEN 2.4b18.5 or newer. No native app, everything happens in the [Web UI](Web-UI). |
+| PS4 | RommPS | Experimental | GoldHEN 2.4b18.5 or newer. There's no native app, so everything happens in the [Web UI](Web-UI). |
 | Steam Deck | RommDeck | Stable | SteamOS, Game Mode and Desktop Mode. Any other x86_64 Linux works too. |
 | Linux ARM handhelds | RommDeck (aarch64) | Bonus build | Tested by others on an AYN Odin 3. Needs desktop OpenGL (usually Mesa's Zink). |
 

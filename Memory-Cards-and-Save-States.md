@@ -2,7 +2,7 @@
 
 Save states are snapshots of an emulator's memory. They're handy, but they are **fragile**. A state from one emulator (or one core) usually won't load in another, and even the same emulator can change its state format between versions.
 
-My take: states are for quick resume, or for saving your ass when you forgot to save. They don't really need to follow you across devices. That's why RommPS only sends a state down to an emulator that can actually load it, and leaves it alone everywhere else.
+The way I see it, states are for quick resume, or for saving your ass when you forgot to save. They don't really need to follow you across devices. That's why RommPS only sends a state down to an emulator that can actually load it, and leaves it alone everywhere else.
 
 Pick a mode in **Settings > Save states**:
 
@@ -26,13 +26,13 @@ Each game gets its own card holding only its saves. That card syncs as the game'
 
 For PS2, a card goes up as an 8 MB card with just that game's saves on it. That's the same format RomM's own [argosy-sigil](https://github.com/rommapp/argosy-sigil) makes, so Argosy and other RomM clients can load them.
 
-In **PS5SX2** and RetroArch's PS5SX2 core, RommPS sets this up for you. It writes each game's settings so the game uses its own card, copies that game's saves over from the shared card, and leaves the shared card alone. Slot 2 stays shared, for the games that go looking for another game's save (sequels importing data and so on). No menu diving required.
+In **PS5SX2** and RetroArch's PS5SX2 core, RommPS sets this up for you, no menu diving required. It writes each game's settings so the game uses its own card, copies that game's saves over from the shared card, and leaves the shared card alone. Slot 2 stays shared, for the games that go looking for another game's save (sequels importing data and so on).
 
 **Crux2** has its own per-game cards setting. Turn on *A memory card for each game* in Crux2 and RommPS follows it.
 
 ### Shared cards
 
-The emulator's usual one or two cards, shared by every game. These sync **whole**, as RomM memory cards, between the devices that use them. This needs **RomM 5.3.0** or newer.
+These are the emulator's usual one or two cards, shared by every game. They sync **whole**, as RomM memory cards, between the devices that use them. This needs **RomM 5.3.0** or newer.
 
 - When both sides changed, the newer card wins, and the other is kept as a backup.
 - A blank card never replaces one that has saves on it.

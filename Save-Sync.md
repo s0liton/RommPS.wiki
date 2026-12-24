@@ -1,4 +1,4 @@
-Save sync is the reason this app exists. RommPS watches your emulators' save folders, uploads changes to RomM as they happen, and brings down saves you made on your other devices. It sticks to RomM's own sync API, so it works alongside the other RomM clients without stepping on them.
+Save sync is the whole reason I built this app. RommPS watches your emulators' save folders, uploads changes to RomM as they happen, and brings down saves you made on your other devices. It sticks to RomM's own sync API, so it works alongside the other RomM clients without stepping on them.
 
 Don't want any of it? Turn off **Settings > Save sync** and RomM is just for games.
 
@@ -28,7 +28,7 @@ A few things happen no matter what you pick:
 
 ### While a game is running
 
-While a game is running, RommPS only **uploads**. Anything new from RomM waits until you close the game. Nobody wants a save swapped out from under a running emulator. If that's what's happening, you'll see *Its newer save comes down once X is closed*.
+While a game is running, RommPS only **uploads**, so anything new from RomM waits until you close the game (you really don't want a save swapped out from under a running emulator). When a save is waiting like that, you'll see *Its newer save comes down once X is closed*.
 
 ## How it decides what goes where
 
@@ -44,7 +44,7 @@ RommPS never overwrites local changes it hasn't uploaded yet. If a download woul
 
 A save RommPS has never synced before doesn't get to quietly replace one RomM already has, however new its timestamp looks. A fresh emulator install (or EmuDeck's starter files) would otherwise wipe out years of progress just by having a newer date. You'll get a conflict instead, and you pick.
 
-The exception: a save RommPS actually watched you make while the emulator was running goes up as usual.
+The exception is a save RommPS actually watched you make while the emulator was running, which goes up as usual.
 
 ## Conflicts
 
@@ -85,12 +85,14 @@ Each device shows up in RomM under its own name (change it with **Device name** 
 
 ## Seeing what happened
 
+<img src="https://raw.githubusercontent.com/wiki/s0liton/RommPS/images/deck-activity.png" width="720" alt="The activity log">
+
 - **Home > Activity** (or the Status page in the web UI) logs every upload, download, conflict and error. The web UI can filter it to saves, save states or problems.
 - **Home > Tracked saves** lists every save and state being kept in sync, by platform.
 - The web UI also flags **saves in the wrong folder** (with a button to move them) and **games not found in RomM**.
 
 ## Size limits
 
-RomM has an upload size limit (`MAX_ASSET_UPLOAD_SIZE_BYTES` on the server). Saves are compressed before upload, which keeps most things under it, but a save that's still too big is skipped and RommPS tells you which. Raise the limit on your server if you hit it.
+RomM has an upload size limit (`MAX_ASSET_UPLOAD_SIZE_BYTES` on the server). Saves are compressed before upload, which keeps most things under it, but a save that's still too big is skipped and RommPS tells you which one. Raise the limit on your server if you hit it.
 
 See also: [Memory Cards and Save States](Memory-Cards-and-Save-States).

@@ -22,7 +22,7 @@ RommPS is a [RomM](https://romm.app) client for jailbroken PS5 and PS4 consoles.
 - Browses your library by platform, collection and favorites.
 - Handles multiple console accounts, each linked to its own RomM user, including emulators that have users of their own.
 - Has a nice native UI on the console and a web UI for when you're on your phone or computer.
-- Launches games straight from the app. Every emulator on the Steam Deck, RetroArch on the PS5 (early access).
+- Launches games straight from the app, with every emulator on the Steam Deck and with RetroArch on the PS5 (early access).
 
 ## Where to start
 
@@ -77,3 +77,12 @@ RommPS is a [RomM](https://romm.app) client for jailbroken PS5 and PS4 consoles.
 [Profile Reference](Profile-Reference) ·
 [Building from Source](Building-from-Source) ·
 [Contributing](Contributing)
+
+**For the best experience...***
+This app is pretty complex in how it interacts with files and folders on your systems to achieve all the neat "moving around" like multiple user support, multiple emulators synced together, etc.. For that reason, I ask that you are **patient** as you use the app. I'm not suggesting you need to wait a minute between each operation, but more so be aware that each time you load, close, or download a game, things are happening in the background to put the game, saves, BIOS files into place. What I mean is...don't be crackhead and:
+
+- Avoid rapid changes between emulators, games, and users. RommPS needs a little bit of time to sync things. It has safeguards, but still.
+- Get into the habit of closing games/emulators via the close game menu the console or in-game quit options.
+- Don't rely on save states for your everyday saving, and disable those "start from state" features in favor of loading actual saves each time. This is really general advice for any emulation really.
+- Avoid manipulating game files and saves in the file system directly.
+

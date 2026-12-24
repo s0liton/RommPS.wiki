@@ -1,13 +1,19 @@
-The Library is your RomM library, browsable from the couch. Everything you download lands in the folder your emulator actually reads, so there's no shuffling files around afterwards.
+The Library is where you browse your RomM library from the couch. Everything you download lands in the folder your emulator actually reads, so there's no shuffling files around afterwards.
 
 ## Browsing
+
+<img src="https://raw.githubusercontent.com/wiki/s0liton/RommPS/images/deck-library.png" width="720" alt="The Library tab, by platform">
 
 The Library opens on **Platforms**. Press **Square** to switch to **Collections**.
 
 - **Platforms** shows one tile per platform in RomM, with how many games it has and which emulator plays it (or *No emulator*). If you have any favorites, a **Favorites** tile comes first.
 - **Collections** shows RomM's collections, grouped into sections: Collections, Smart collections, Franchises, Series, Genres, Companies, Game modes and so on. Use **L2/R2** to jump between sections.
 
+<img src="https://raw.githubusercontent.com/wiki/s0liton/RommPS/images/deck-collections.png" width="720" alt="The Library in Collections view">
+
 Open a tile to get the game grid. Games are sorted A to Z. Use **L2/R2** to jump by letter, or move to the right edge for the A-Z bar.
+
+<img src="https://raw.githubusercontent.com/wiki/s0liton/RommPS/images/deck-platform-grid.png" width="720" alt="A platform's game grid, with the A-Z bar on the right">
 
 Badges on the covers:
 
@@ -20,7 +26,9 @@ Badges on the covers:
 
 ### Search
 
-Press **Triangle** to search. Inside a platform or collection it searches just that, from the top level it searches every platform. Results show up as you type, after a short pause.
+<img src="https://raw.githubusercontent.com/wiki/s0liton/RommPS/images/deck-search.png" width="720" alt="Searching every platform">
+
+Press **Triangle** to search. Inside a platform or collection it searches just that, and from the top level it searches every platform. Results show up as you type, after a short pause.
 
 ## Game details
 
@@ -48,7 +56,7 @@ RomM can group several files under one game: regional versions, multiple discs, 
 
 ### Install a whole collection
 
-Inside a collection, press **Square**, then **Square** again within 4 seconds, to download every game in it. The double press is on purpose. Nobody wants 400 GB of PS2 games because they bumped a button.
+Inside a collection, press **Square**, then **Square** again within 4 seconds, to download every game in it. The double press is on purpose, so bumping a button doesn't land you with 400 GB of PS2 games.
 
 ## The Queue
 
@@ -60,9 +68,11 @@ The **Queue** tab shows downloads with their state, speed and progress.
 - Failed or cancelled downloads can be retried with **Cross**.
 - **Square** clears finished ones.
 
-Downloads keep going in the background after you close the app. That's the whole point of the background service.
+Downloads keep going after you close the app, because the background service is the one doing them.
 
 ## On this device
+
+<img src="https://raw.githubusercontent.com/wiki/s0liton/RommPS/images/deck-on-deck.png" width="720" alt="The On Deck tab">
 
 The **On PS5 / On Deck** tab lists every game on the device, grouped by platform, with its size and any update or DLC tags. Left/right jumps between platforms.
 

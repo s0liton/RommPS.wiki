@@ -1,4 +1,4 @@
-RommDeck is RommPS for the Steam Deck. Same sync engine, same app, rebuilt for a 1280x800 screen with a controller in your hands. It works with RetroDECK, EmuDeck, and whatever emulators you installed yourself, all at once if that's your thing.
+RommDeck is RommPS for the Steam Deck. It's the same app and sync engine, rebuilt for a 1280x800 screen and a controller in your hands. It works with RetroDECK, EmuDeck, and whatever emulators you installed yourself, all at once if that's your thing.
 
 ![RommDeck on the Steam Deck](https://raw.githubusercontent.com/wiki/s0liton/RommPS/images/steamdeck-library.png)
 
@@ -35,7 +35,7 @@ This puts RommDeck in `~/.local/share/rommdeck` and adds it to the Desktop Mode 
 
 Every release also has an `aarch64` build (`RommDeck-<version>-aarch64.AppImage`, plus a matching tarball) for ARM handhelds running desktop Linux. The installer picks it automatically on those machines.
 
-Consider it a bonus. It's built and tested by CI, but I don't own an ARM handheld. It was first confirmed working on an AYN Odin 3. A few things to know:
+Consider it a bonus. CI builds and tests it, but I don't own an ARM handheld myself. It was first confirmed working on an AYN Odin 3. A few things to know:
 
 - The app needs desktop OpenGL, which on these devices usually means Mesa's Zink.
 - The built-in emulator profiles assume the Deck's usual suspects. Bring your own [custom profiles](Custom-Emulator-Profiles) for anything else.
@@ -43,7 +43,7 @@ Consider it a bonus. It's built and tested by CI, but I don't own an ARM handhel
 
 ## How it runs
 
-The background service is a systemd user service called `romm-sync.service`. It starts with your session in both Game Mode and Desktop Mode, and restarts itself if it crashes. The app is just a window into it, so closing the app doesn't stop syncing. Only one copy of the app opens at a time. Launching it again brings the open one forward.
+The background service is a systemd user service called `romm-sync.service`. It starts with your session in both Game Mode and Desktop Mode, and restarts itself if it crashes. The app is just a window into it, so closing the app doesn't stop syncing. Only one copy of the app opens at a time, so launching it again just brings the open one forward.
 
 ```sh
 systemctl --user status romm-sync     # is it running?

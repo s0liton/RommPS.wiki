@@ -16,7 +16,7 @@ Each install gets its own profile, so RetroDECK's PCSX2 and a standalone PCSX2 c
 
 ## RetroArch
 
-RetroDECK's, the Flathub Flatpak (EmuDeck's), and a native install, side by side, each with its own profile. Every system you have a core for is picked up: NES, SNES, the Game Boy family, Genesis, N64, PS1, arcade (FinalBurn Neo and MAME), PC Engine, Saturn, Dreamcast and friends.
+RetroDECK's copy, the Flathub Flatpak (EmuDeck's) and a native install can all sit side by side, each with its own profile. Every system you have a core for is picked up: NES, SNES, the Game Boy family, Genesis, N64, PS1, arcade (FinalBurn Neo and MAME), PC Engine, Saturn, Dreamcast and friends.
 
 ## Standalone emulators
 

@@ -20,9 +20,9 @@ flowchart LR
   Svc -- "updates" --> GH
 ```
 
-**The background service** (`romm-sync`) does all the real work. It's plain C, and the same code in `src/` runs on every device. It talks to RomM, watches save folders, downloads games, swaps users, installs updates, and serves the web UI and a JSON API on port 8780. On the consoles it's an ELF payload, on the Deck it's a systemd user service.
+**The background service** (`romm-sync`) is where most of the work happens. It's plain C, and the same code in `src/` runs on every device. It talks to RomM, watches save folders, downloads games, swaps users, installs updates, and serves the web UI and a JSON API on port 8780. On the consoles it's an ELF payload, and on the Deck it's a systemd user service.
 
-**The native app** is a client of that API and nothing more. Close it and nothing stops. On the PS5 it's a Vulkan app built on mihawk-99's homebrew app base and BlackBearReloaded's UI kit. On the Deck it's the same UI code on SDL3 and OpenGL. The PS4 has no native UI: its home screen app installs the payload and opens the web UI.
+**The native app** is just a client of that API, so closing it doesn't stop anything. On the PS5 it's a Vulkan app built on mihawk-99's homebrew app base and BlackBearReloaded's UI kit. On the Deck it's the same UI code on SDL3 and OpenGL. The PS4 doesn't have a native UI. Its home screen app installs the payload and opens the web UI.
 
 **The web UI** (`ui/`) is a single HTML page, CSS and themes, embedded into the service at build time.
 

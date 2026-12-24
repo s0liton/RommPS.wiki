@@ -56,7 +56,7 @@ Any other core you install for a system RomM knows (PS1, N64, Dreamcast, Saturn,
 | PS5-ECAM | Wii U, 3DS, DS, Switch | ✅ | ⚠️ | 3DS and DS states only, and they only load in PS5-ECAM. |
 | [ProsperoEden](https://github.com/blackbearreloaded/ProsperoEden) | Switch | ✅ | ➖ | Games with updates and DLC, keys, and one Switch user's saves. Steps aside if ProsperoEden's own RomM sync is set up. |
 | EglantinePS5 | Switch 2 | ✅ | ➖ | Early days. `.nup` games, no keys or firmware needed. Shares saves with Lichii on the Deck. |
-| Mariachii | Switch 2 | ✅ | ➖ | `.nup` games, no keys or firmware. Saves in a slot of their own, since only Mariachii loads them. Barely tested, keep a copy of anything you'd cry over. |
+| Mariachii | Switch 2 | ✅ | ➖ | `.nup` games, no keys or firmware. Saves in a slot of their own, since only Mariachii loads them. Barely tested, so keep a copy of anything you'd cry over. |
 | Stella PS5 | Atari 2600, 5200, 7800, Lynx | ➖ | ➖ | Games only. These systems never had saves. |
 | Furry5ZX | ZX Spectrum | ➖ | ➖ | Games only. |
 | Mednafen | PS1, NES, SNES, GB, GBC, GBA, Genesis, SMS, Game Gear, PC Engine and more | ✅ | ✅ | Off until you turn it on. |
@@ -68,7 +68,7 @@ Any other core you install for a system RomM knows (PS1, N64, Dreamcast, Saturn,
 
 ## Several emulators for one system
 
-You can sync games and saves for more than one emulator per system (PS2 in both RetroArch and PS5SX2, for example). One is the **main** emulator, where games download. The others are added with **Also in...** in the emulator settings.
+You can sync games and saves for more than one emulator per system (PS2 in both RetroArch and PS5SX2, for example). One is the **main** emulator, which is where games download, and you add the others with **Also in...** in the emulator settings.
 
 On the PS5, extras don't get their own copy of every game. The main emulator's games folder gets mounted into the others while they run. The PS5's file system has no hardlinks, so mounting is how we get around that without wasting your storage.
 
